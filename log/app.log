@@ -1,0 +1,51 @@
+info: User Login Success: dhivyasaravanan@gmail.com {"timestamp":"2026-06-17T08:53:55.353Z"}
+error: Login Failed: dhivyasaravanan@gmail.com {"timestamp":"2026-06-17T08:53:55.356Z"}
+error: logger is not defined {"timestamp":"2026-06-17T08:53:59.336Z"}
+info: User Login Success: dhivyasaravananomg@gmail.com {"timestamp":"2026-06-17T08:56:05.764Z"}
+error: Login Failed: dhivyasaravananomg@gmail.com {"timestamp":"2026-06-17T08:56:05.769Z"}
+error: logger is not defined {"timestamp":"2026-06-17T08:56:25.540Z"}
+info: User Login Success: dhivyasaravananomg@gmail.com {"timestamp":"2026-06-17T08:59:20.526Z"}
+error: Login Failed: dhivyasaravananomg@gmail.com {"timestamp":"2026-06-17T08:59:20.528Z"}
+info: Todo Created by User 7 {"timestamp":"2026-06-17T09:02:19.691Z"}
+info: Notification sent successfullly {"timestamp":"2026-06-17T09:02:19.705Z"}
+info: Todo Deleted by User 7 {"timestamp":"2026-06-17T09:04:14.251Z"}
+info: User Login Success: Presidio@gamil.com {"timestamp":"2026-06-18T04:51:53.857Z"}
+error: Login Failed: Presidio@gamil.com {"timestamp":"2026-06-18T04:51:53.864Z"}
+info: User Login Success: Presidio@gmail.com {"timestamp":"2026-06-18T04:52:33.919Z"}
+error: Login Failed: Presidio@gmail.com {"timestamp":"2026-06-18T04:52:33.920Z"}
+error: Expected property name or '}' in JSON at position 7 (line 2 column 5) {"timestamp":"2026-06-18T04:54:50.204Z"}
+info: Todo Created by User 8 {"timestamp":"2026-06-18T04:55:02.796Z"}
+info: Notification sent successfullly {"timestamp":"2026-06-18T04:55:02.798Z"}
+info: GET /api/todos/overdue 404 {"timestamp":"2026-06-18T05:05:49.076Z"}
+error: Unexpected end of JSON input {"timestamp":"2026-06-18T05:06:07.137Z"}
+error: Unexpected end of JSON input {"timestamp":"2026-06-18T05:07:10.863Z"}
+info: GET /api/todos/overdue 404 {"timestamp":"2026-06-18T05:08:17.669Z"}
+info: User Login Success: presidio-task2@gmail.com {"timestamp":"2026-06-18T05:24:54.776Z"}
+error: Login Failed: presidio-task2@gmail.com {"timestamp":"2026-06-18T05:24:54.780Z"}
+error: Cannot destructure property 'title' of 'req.body' as it is undefined. {"timestamp":"2026-06-18T05:25:48.009Z"}
+info: Todo Created by User 9 {"timestamp":"2026-06-18T05:25:59.263Z"}
+info: Notification sent successfullly {"timestamp":"2026-06-18T05:25:59.264Z"}
+error: Cannot destructure property 'title' of 'req.body' as it is undefined. {"timestamp":"2026-06-18T05:29:25.194Z"}
+info: GET /api/admin/users 404 {"timestamp":"2026-06-18T05:31:11.693Z"}
+info: GET /api/admin/users 404 {"timestamp":"2026-06-18T05:31:33.536Z"}
+info: GET /api/admin/users 403 {"timestamp":"2026-06-18T05:33:55.517Z"}
+info: User Login Success: presidio-task2@gmail.com {"timestamp":"2026-06-18T05:39:38.907Z"}
+error: Login Failed: presidio-task2@gmail.com {"timestamp":"2026-06-18T05:39:38.908Z"}
+info: GET /api/admin/users 403 {"timestamp":"2026-06-18T05:42:02.756Z"}
+info: User Login Success: presidio-task2@gmail.com {"timestamp":"2026-06-18T05:42:20.506Z"}
+error: Login Failed: presidio-task2@gmail.com {"timestamp":"2026-06-18T05:42:20.506Z"}
+info: User Login Success: presidio-task2@gmail.com {"timestamp":"2026-06-18T05:42:49.218Z"}
+error: Login Failed: presidio-task2@gmail.com {"timestamp":"2026-06-18T05:42:49.219Z"}
+info: GET /api/admin/users 403 {"timestamp":"2026-06-18T05:43:05.194Z"}
+info: User Login Success: presidio-task2@gmail.com {"timestamp":"2026-06-18T05:45:24.634Z"}
+error: Login Failed: presidio-task2@gmail.com {"timestamp":"2026-06-18T05:45:24.640Z"}
+info: GET /api/admin/users 403 {"timestamp":"2026-06-18T05:45:41.796Z"}
+info: GET /api/admin/users 403 {"timestamp":"2026-06-18T05:47:19.329Z"}
+info: GET /api/admin/users 403 {"timestamp":"2026-06-18T05:47:20.616Z"}
+info: User Login Success: presidio-task2@gmail.com {"timestamp":"2026-06-18T05:56:04.657Z"}
+error: Login Failed: presidio-task2@gmail.com {"timestamp":"2026-06-18T05:56:04.661Z"}
+info: GET /api/admin/users 403 {"timestamp":"2026-06-18T05:56:21.972Z"}
+info: GET /api/admin/users 403 {"timestamp":"2026-06-18T05:56:23.333Z"}
+info: User Login Success: presidioChennai-task2@gmail.com {"timestamp":"2026-06-18T05:57:13.389Z"}
+error: Login Failed: presidioChennai-task2@gmail.com {"timestamp":"2026-06-18T05:57:13.389Z"}
+info: GET /api/admin/users 200 {"timestamp":"2026-06-18T05:57:32.744Z"}
